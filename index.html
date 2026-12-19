@@ -1,24 +1,35 @@
 <!DOCTYPE HTML>
 <html lang="es">
   <head>
-    <title>Portfolio – Lucas Martinez</title>
+    <title>Lucas Gastón Martínez — Cybersecurity (IAM, GRC, SOC) &amp; Functional Analysis</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="assets/css/main.css" />
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
   </head>
-  <body class="is-preload">
+  <body class="is-preload cyber-theme terminal-theme">
+
+    <!-- Barra de progreso de scroll -->
+    <div id="scroll-progress" aria-hidden="true"></div>
 
     <!-- Barra lateral -->
     <section id="sidebar">
       <div class="inner">
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <span class="mono-text">STATUS: READY</span>
+        </div>
         <nav>
           <ul>
-            <li><a href="#intro">Inicio 👋</a></li>
-            <li><a href="#one">Sobre mí 💼</a></li>
-            <li><a href="#two">Habilidades 🔧</a></li>
-            <li><a href="#four">Certificaciones 🎓</a></li>
-            <li><a href="#three">Contacto 📫</a></li>
+            <li><a href="#intro" data-i18n="nav_home">01_inicio</a></li>
+            <li><a href="#one" data-i18n="nav_about">02_sobre_mi</a></li>
+            <li><a href="#experience" data-i18n="nav_labs">03_labs_y_exp</a></li>
+            <li><a href="#two" data-i18n="nav_skills">04_competencias</a></li>
+            <li><a href="#four" data-i18n="nav_certs">05_formacion</a></li>
+            <li><a href="#three" data-i18n="nav_contact">06_contacto</a></li>
           </ul>
         </nav>
       </div>
@@ -27,113 +38,225 @@
     <!-- Contenedor principal -->
     <div id="wrapper">
 
-      <!-- Introducción -->
+      <!-- Introducción / Hero Terminal -->
       <section id="intro" class="wrapper style1 fullscreen fade-up">
         <div class="inner">
-          <h1>Hola, soy Lucas Martinez 👋</h1>
-          <p>Analista Funcional apasionado por el aprendizaje, el crecimiento y hacer que las cosas funcionen de manera más inteligente. Me encanta enfrentar nuevos desafíos, optimizar procesos y explorar soluciones innovadoras — especialmente en ciberseguridad, donde puedo convertir la curiosidad en impacto real.</p>
-          <ul class="actions">
-            <li><a href="#one" class="button scrolly">Saber más</a></li>
-          </ul>
+          <div class="terminal-window hero-terminal">
+            <div class="terminal-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="terminal-title">lucas@cybersec:~$ whoami</span>
+            </div>
+            <div class="terminal-body">
+              <p class="prompt-line"><span class="prompt-symbol">$</span> <span class="prompt-cmd">whoami --role</span></p>
+              <h1 class="hero-name" data-i18n="hero_title">Lucas Gastón Martínez</h1>
+              <p class="typewriter-line">
+                <span class="prompt-symbol">&gt;</span>
+                <span id="typewriter-text">IAM &amp; GRC</span><span class="cursor" aria-hidden="true">_</span>
+              </p>
+              <p class="hero-subtitle" data-i18n="hero_subtitle">Perfil en transición hacia Ciberseguridad (IAM, GRC, SOC y Cloud), respaldado por más de 4 años como Analista Funcional en control de accesos, procesos operativos, SQL y Power BI.</p>
+
+              <div class="status-grid">
+                <div class="status-chip">
+                  <span class="chip-label">LOC</span>
+                  <span class="chip-val" data-i18n="chip_loc">Buenos Aires, AR</span>
+                </div>
+                <div class="status-chip">
+                  <span class="chip-label">EDU</span>
+                  <span class="chip-val">UNTREF · Ciber</span>
+                </div>
+                <div class="status-chip">
+                  <span class="chip-label">ENG</span>
+                  <span class="chip-val">EF SET C2</span>
+                </div>
+                <div class="status-chip">
+                  <span class="chip-label">MODE</span>
+                  <span class="chip-val" data-i18n="chip_mode">Remoto / Híbrido</span>
+                </div>
+              </div>
+
+              <ul class="actions">
+                <li><a href="#experience" class="button scrolly cyber-btn-primary" data-i18n="hero_cta_labs">./ver_labs_y_exp</a></li>
+                <li><a href="#three" class="button scrolly" data-i18n="hero_cta_contact">./contacto</a></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </section>
 
       <!-- Sobre mí -->
       <section id="one" class="wrapper style2 spotlights">
         <section>
-          <a href="#" class="image"><img src="fotolucas.jpg" alt="Imagen de perfil" data-position="center center"/></a>
+          <a href="#experience" class="image"><img src="images/fotolucas.jpg" alt="Lucas Gastón Martínez" data-position="center center" /></a>
           <div class="content">
             <div class="inner">
-              <h2>Sobre mí 💼</h2>
-              <p>Tengo experiencia como Analista Funcional en el sector financiero, enfocado en cuentas corrientes, cobranzas, facturación, tesorería, contabilidad y otros procesos administrativos, utilizando diversas aplicaciones web y sistemas ERP, además de generar reportes con Power BI. Paralelamente, he completado estudios en ciberseguridad, ciencia de datos, transformación digital y lenguajes de programación, lo que fortaleció mi mentalidad analítica y amplió mis habilidades técnicas.</p>
+              <p class="section-cmd"><span class="prompt-symbol">$</span> cat about.md</p>
+              <h2 data-i18n="about_title">Sobre mí</h2>
+              <p data-i18n="about_p1">Egresado de la Diplomatura en Ciberseguridad de la UNTREF (proyecto final aprobado, certificado en trámite) con práctica activa en IAM, GRC, simulación SOC, Cloud y OSINT.</p>
+              <p data-i18n="about_p2">Mi experiencia previa en entornos ERP y procesos operativos aporta criterio de negocio, mínimo privilegio, segregación de funciones (SoD), trazabilidad de datos y análisis con SQL, Power BI y n8n.</p>
               <ul class="actions">
-                <li><a href="#two" class="button">Mis habilidades 🔧</a></li>
+                <li><a href="#experience" class="button" data-i18n="about_cta">./explorar_labs</a></li>
               </ul>
             </div>
           </div>
         </section>
       </section>
 
-      <!-- Habilidades -->
-      <section id="two" class="wrapper style3 fade-up">
+      <!-- Labs y Trayectoria -->
+      <section id="experience" class="wrapper style3 fade-up">
         <div class="inner">
-          <h2>Habilidades 🔧</h2>
-          <p>Disfruto trabajar de manera interdisciplinaria y actualizar constantemente mis conocimientos. Mi perfil combina curiosidad técnica, habilidades de comunicación y pensamiento analítico.</p>
+          <p class="section-cmd"><span class="prompt-symbol">$</span> ls -la ./labs_and_experience</p>
+          <h2 data-i18n="labs_title">Proyectos, Labs y Trayectoria</h2>
+          <p data-i18n="labs_intro">Prácticas aplicadas de seguridad y gobierno de accesos junto a experiencia real en sistemas empresariales.</p>
+
           <div class="features">
-            <section>
-              <span class="icon solid major fa-code"></span>
-              <h3>Tecnologías y Herramientas</h3>
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">iam_sod_audit.sql</span>
+              </div>
+              <span class="icon solid major fa-user-shield"></span>
+              <h3 data-i18n="lab_iam_title">IAM, Entra ID y Auditoría SoD</h3>
               <ul>
-                <li>Power BI para análisis de datos y visualización de indicadores</li>
-                <li>SQL y otros lenguajes de programación para consultas y gestión de bases de datos</li>
-                <li>Python para automatización, análisis de datos y scripting</li>
-                <li>QA y Testing Manual para asegurar calidad y correcto funcionamiento de aplicaciones</li>
-                <li>Sistemas ERP para gestión integral de procesos financieros y administrativos</li>
-                <li>Aplicaciones web empresariales para soporte de operaciones y reportes</li>
+                <li data-i18n="lab_iam_1">Microsoft Entra ID: ciclo de vida de identidades, grupos RBAC, MFA y políticas base.</li>
+                <li data-i18n="lab_iam_2">Auditoría SoD en SQL: detección automatizada de conflictos de acceso y fraude interno.</li>
+                <li data-i18n="lab_iam_3">AWS y GRC: políticas IAM, llaves KMS y Gap Analysis (ISO 27001, NIST, CIS Controls).</li>
               </ul>
             </section>
-            <section>
-              <span class="icon solid major fa-shield-alt"></span>
-              <h3>Enfoque de Aprendizaje</h3>
+
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">soc_osint_lab.py</span>
+              </div>
+              <span class="icon solid major fa-crosshairs"></span>
+              <h3 data-i18n="lab_soc_title">SOC, OSINT y MITRE ATT&amp;CK</h3>
               <ul>
-                <li>Fortalecer fundamentos de ciberseguridad: redes, modelado de amenazas y gestión de riesgos</li>
-                <li>Optimizar habilidades en Python y SQL para automatización de procesos y análisis de datos</li>
-                <li>Ampliar técnicas de análisis de datos mediante Power BI y storytelling de información</li>
-                <li>Actualizar conocimientos en tecnologías emergentes y transformación digital</li>
+                <li data-i18n="lab_soc_1">Simulación SOC en Splunk y TryHackMe: análisis de logs y correlación de alertas.</li>
+                <li data-i18n="lab_soc_2">Proyecto final IA y OSINT: auditoría en lab virtual con escáner en Python y MITRE ATT&amp;CK.</li>
+                <li data-i18n="lab_soc_3">Repositorio: <a href="https://github.com/lucasgm94?tab=repositories" target="_blank">GitHub (lucasgm94)</a>.</li>
               </ul>
             </section>
-            <section>
-              <span class="icon solid major fa-users"></span>
-              <h3>Habilidades Blandas</h3>
+
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">cromosol_2021_2025.log</span>
+              </div>
+              <span class="icon solid major fa-briefcase"></span>
+              <h3 data-i18n="exp_main_title">Analista Funcional, Datos y Procesos · Cromosol</h3>
+              <p class="role-period" data-i18n="exp_main_period">09/2021 – 09/2025</p>
               <ul>
-                <li>Pensamiento analítico para evaluar información y tomar decisiones basadas en datos</li>
-                <li>Autonomía y adaptabilidad para trabajar de manera independiente y ajustarme a distintos entornos</li>
-                <li>Trabajo en equipo y comunicación efectiva para colaborar y transmitir ideas claramente</li>
-                <li>Resolución de problemas mediante enfoque estructurado y creativo</li>
+                <li data-i18n="exp_main_1">Altas, bajas y cambios de permisos en ERP y web bajo mínimo privilegio y SoD.</li>
+                <li data-i18n="exp_main_2">Tableros en Power BI, conciliación de cobranzas y trazabilidad de datos.</li>
+                <li data-i18n="exp_main_3">Requerimientos, testing funcional, incidencias (GLPI / Jira) y migración de ERP.</li>
               </ul>
             </section>
-            <section>
-              <span class="icon solid major fa-satellite"></span>
-              <h3>Cursos en Curso</h3>
+
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">ops_base_2018_2021.log</span>
+              </div>
+              <span class="icon solid major fa-layer-group"></span>
+              <h3 data-i18n="exp_base_title">Base Operativa y Contable (2018 – 2021)</h3>
+              <p class="role-period" data-i18n="exp_base_period">Distribuidora Sancri · Lustramax Mayorista · Rolito</p>
               <ul>
-                <li><strong>Análisis de Datos – LinkedIn Learning:</strong> enfoque en métricas, visualización y toma de decisiones basada en datos.</li>
-                <li><strong>Analista Junior en Ciberseguridad – Cisco Networking Academy:</strong> fundamentos de redes, seguridad y gestión de incidentes.</li>
-                <li><strong>Programación en Python – Udemy:</strong> lógica de programación, estructuras de datos y automatización.</li>
-                <li><strong>Programación en SQL – Udemy:</strong> consultas, modelado de bases de datos y optimización de rendimiento.</li>
-                <li><strong>Software Testing (QA) – Udemy:</strong> técnicas de prueba manual y buenas prácticas de aseguramiento de calidad.</li>
+                <li data-i18n="exp_base_1">Conciliación de cuentas corrientes, control de facturación y cierres operativos.</li>
+                <li data-i18n="exp_base_2">Testing funcional en migración de ERP y control de inventarios / caja y valores.</li>
               </ul>
             </section>
           </div>
         </div>
       </section>
 
-      <!-- Certificaciones -->
-      <section id="four" class="wrapper style5 fade-up">
+      <!-- Competencias -->
+      <section id="two" class="wrapper style1 fade-up">
         <div class="inner">
-          <h2>Certificaciones e Idiomas 🎓</h2>
-          <h3><span class="icon solid fa-certificate"></span> Certificaciones</h3>
+          <p class="section-cmd"><span class="prompt-symbol">$</span> cat skills.json</p>
+          <h2 data-i18n="skills_title">Competencias Clave</h2>
+          <p data-i18n="skills_intro">Herramientas y marcos de trabajo ordenados por dominio técnico.</p>
+
+          <div class="features">
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">security_iam_grc</span>
+              </div>
+              <span class="icon solid major fa-shield-alt"></span>
+              <h3 data-i18n="sk_sec_title">Seguridad, IAM y GRC</h3>
+              <ul>
+                <li data-i18n="sk_sec_1">IAM, Microsoft Entra ID, Mínimo Privilegio, SoD, Gestión de Vulnerabilidades</li>
+                <li data-i18n="sk_sec_2">GRC, Gap Analysis, CIS Controls, ISO/IEC 27000 / 27001, OSINT, MITRE ATT&amp;CK</li>
+              </ul>
+            </section>
+
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">soc_network_cloud</span>
+              </div>
+              <span class="icon solid major fa-terminal"></span>
+              <h3 data-i18n="sk_soc_title">SOC, Redes y Cloud</h3>
+              <ul>
+                <li data-i18n="sk_soc_1">Splunk, TryHackMe, Wireshark, Redes (OSI, TCP/IP), Linux (Kali Linux)</li>
+                <li data-i18n="sk_soc_2">AWS (IAM, KMS, S3, Cloud Security), Docker, VirtualBox</li>
+              </ul>
+            </section>
+
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">data_automation</span>
+              </div>
+              <span class="icon solid major fa-database"></span>
+              <h3 data-i18n="sk_data_title">Datos y Automatización</h3>
+              <ul>
+                <li data-i18n="sk_data_1">SQL (MySQL), PL/SQL (Oracle APEX), Python, PowerShell, n8n</li>
+                <li data-i18n="sk_data_2">Power BI, Looker Studio, calidad y conciliación de datos</li>
+              </ul>
+            </section>
+
+            <section class="cyber-card terminal-card">
+              <div class="card-top-bar">
+                <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+                <span class="card-file">functional_itsm</span>
+              </div>
+              <span class="icon solid major fa-project-diagram"></span>
+              <h3 data-i18n="sk_func_title">Análisis Funcional e ITSM</h3>
+              <ul>
+                <li data-i18n="sk_func_1">Relevamiento, documentación de procesos, testing funcional y evidencias</li>
+                <li data-i18n="sk_func_2">ERP Softland, CoWeb, GLPI, Jira, Confluence, Trello, Notion, Miro</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formación, Certificaciones e Idiomas -->
+      <section id="four" class="wrapper style2 fade-up">
+        <div class="inner">
+          <p class="section-cmd"><span class="prompt-symbol">$</span> cat education_certs.md</p>
+          <h2 data-i18n="certs_title">Formación, Certificaciones e Idiomas</h2>
+
+          <h3 data-i18n="edu_heading"><span class="icon solid fa-graduation-cap"></span> Educación</h3>
           <ul>
-            <li>Auxiliar Contable – Eddis Educativa – Nov. 2023</li>
-            <li>Introducción a la Ciberseguridad – Fundación Telefónica – Nov. 2024</li>
-            <li>Introducción a la Ciberseguridad – Cisco Networking Academy – Nov. 2024</li>
-            <li>Introducción a la Seguridad Informática – Fundación Telefónica – Nov. 2024</li>
-            <li>Introducción a la Ciencia de Datos – Santander Open Academy – Mar. 2025</li>
-            <li>Transformación Digital – Santander Open Academy – Mar. 2025</li>
-            <li>Programación de Base de Datos Oracle, Lenguaje PL/SQL – e-Learning UTN – Abr. 2025</li>
-            <li>Introducción a la IA Generativa – Santander Open Academy – Jul. 2025</li>
-            <li>Computación en la Nube – Google Skillshop – Jul. 2025</li>
-            <li>Fundamentos de Redes – Cisco Networking Academy – Ago. 2025</li>
-            <li>Realización de una Auditoría Básica del Entorno AWS – AWS Skill Builder – Sep. 2025</li>
-            <li>Modelo de Responsabilidad Compartida de AWS – AWS Skill Builder – Sep. 2025</li>
-            <li>Introducción a AWS Identity and Access Management (IAM) – AWS Skill Builder – Sep. 2025</li>
-            <li>Introducción a AWS Key Management Service – AWS Skill Builder – Sep. 2025</li>
-            <li>Introducción al Panorama de Amenazas 3.0 – Fortinet – Sep. 2025</li>
+            <li data-i18n="edu_untref"><strong>UNTREF:</strong> Diplomatura en Ciberseguridad (03/2026 – 11/2026) · Proyecto final aprobado · Certificado en trámite.</li>
           </ul>
-          <h3><span class="icon solid fa-comment"></span> Idiomas</h3>
+
+          <h3 data-i18n="certs_heading"><span class="icon solid fa-certificate"></span> Certificaciones Destacadas</h3>
           <ul>
-            <li>Español – Nativo</li>
-            <li>Inglés – Intermedio · EF SET C1 Avanzado · Puntaje 65/100</li>
-            <li>Japonés – Intermedio · JLPT N5 · Puntaje 144/180</li>
+            <li data-i18n="cert_1"><strong>Seguridad, GRC y SOC:</strong> SAP (GRC Access Control Fundamentals), Palo Alto Networks (Security Operations Fundamentals), IBM SkillsBuild (GRC, Vulnerability Management, System &amp; Network Security), C1b3rwall (OSINT), Fortinet (Threat Landscape 3.0), LinkedIn Learning (ISO 27000).</li>
+            <li data-i18n="cert_2"><strong>Cloud y Redes:</strong> AWS Entrena Argentina y AWS Skill Builder (Seguridad en la Nube, IAM, KMS, Auditoría Básica), Cisco (Networking Basics), Google (Cloud Computing).</li>
+            <li data-i18n="cert_3"><strong>Datos y Automatización:</strong> Udemy (SQL TOTAL / MySQL), n8n (Course Level 1), UTN FRBA (Oracle APEX / PL/SQL), Santander Open Academy (Ciencia de Datos, IA Generativa, Transformación Digital).</li>
+          </ul>
+
+          <h3 data-i18n="lang_heading"><span class="icon solid fa-comment"></span> Idiomas</h3>
+          <ul>
+            <li data-i18n="lang_es">Español — Nativo</li>
+            <li data-i18n="lang_en">Inglés — Avanzado (EF SET C2 · 73/100)</li>
+            <li data-i18n="lang_ja">Japonés — Básico (JLPT N5 · 144/180)</li>
           </ul>
         </div>
       </section>
@@ -141,16 +264,21 @@
       <!-- Contacto -->
       <section id="three" class="wrapper style1 fade-up">
         <div class="inner">
-          <h2>Contacto 📫</h2>
-          <p>Encontrame en mis perfiles profesionales a continuación.</p>
+          <p class="section-cmd"><span class="prompt-symbol">$</span> ./connect.sh</p>
+          <h2 data-i18n="contact_title">Contacto</h2>
+          <p data-i18n="contact_desc">Disponible para oportunidades en Ciberseguridad (IAM, GRC, SOC, Cloud) y roles híbridos de Análisis Funcional / Datos.</p>
           <div class="split style1">
             <section>
               <ul class="contact">
                 <li>
-                  <h3>Redes Sociales 🌍</h3>
+                  <h3 data-i18n="contact_email_label">Correo</h3>
+                  <a href="mailto:lucasgmartinez7@gmail.com">lucasgmartinez7@gmail.com</a>
+                </li>
+                <li>
+                  <h3 data-i18n="social_title">Perfiles y Repositorios</h3>
                   <ul class="icons">
                     <li><a href="https://www.linkedin.com/in/lucas-gaston-martinez/" target="_blank" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-                    <li><a href="https://lucasgm94.github.io/" target="_blank" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
+                    <li><a href="https://github.com/lucasgm94?tab=repositories" target="_blank" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
                   </ul>
                 </li>
               </ul>
@@ -162,7 +290,10 @@
     </div>
 
     <!-- Botón de traducción -->
-    <button id="translate-btn" style="position: fixed; bottom: 12px; right: 12px; width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #0078ff, #00c6ff); color: white; font-size: 16px; font-weight: bold; border: none; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.25); display: flex; align-items: center; justify-content: center; transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.3s ease; z-index: 999; opacity: 0.85;">🌐</button>
+    <button id="translate-btn" type="button" aria-label="Switch language ES/EN" class="translate-toggle" title="Switch language / Cambiar idioma">
+      <i class="fas fa-shield-alt cyber-btn-icon" aria-hidden="true"></i>
+      <span class="cyber-btn-code">EN</span>
+    </button>
 
     <!-- Scripts -->
     <script src="assets/js/jquery.min.js"></script>
@@ -173,59 +304,204 @@
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
 
-    <!-- Script de traducción -->
+    <!-- Scripts personalizados: Typewriter, Scroll Progress e i18n -->
     <script>
-      const translations = {
-        "Hola, soy Lucas Martinez 👋": "Hi, I'm Lucas Martinez 🚀👋",
-        "Analista Funcional apasionado por el aprendizaje, el crecimiento y hacer que las cosas funcionen de manera más inteligente. Me encanta enfrentar nuevos desafíos, optimizar procesos y explorar soluciones innovadoras — especialmente en ciberseguridad, donde puedo convertir la curiosidad en impacto real.": "Functional Analyst passionate about learning, growth, and making things work smarter. I enjoy tackling new challenges, optimizing processes, and exploring innovative solutions — especially in cybersecurity, where I can turn curiosity into real impact.",
-        "Saber más": "Learn more",
-        "Inicio 👋": "Home 👋",
-        "Sobre mí 💼": "About Me 💼",
-        "Habilidades 🔧": "Skills 🔧",
-        "Certificaciones 🎓": "Certifications 🎓",
-        "Contacto 📫": "Contact 📫",
-        "Tengo experiencia como Analista Funcional en el sector financiero, enfocado en cuentas corrientes, cobranzas, facturación, tesorería, contabilidad y otros procesos administrativos, utilizando diversas aplicaciones web y sistemas ERP, además de generar reportes con Power BI. Paralelamente, he completado estudios en ciberseguridad, ciencia de datos, transformación digital y lenguajes de programación, lo que fortaleció mi mentalidad analítica y amplió mis habilidades técnicas.": "I have experience as a Functional Analyst in the financial sector, focused on current accounts, collections, billing, treasury, accounting, and other administrative processes, using various web applications and ERP systems, and generating reports with Power BI. Additionally, I have completed studies in cybersecurity, data science, digital transformation, and programming languages, strengthening my analytical mindset and expanding my technical skills.",
-        "Mis habilidades 🔧": "My Skills 🔧",
-        "Disfruto trabajar de manera interdisciplinaria y actualizar constantemente mis conocimientos. Mi perfil combina curiosidad técnica, habilidades de comunicación y pensamiento analítico.": "I enjoy working across disciplines and constantly updating my knowledge. My profile combines technical curiosity, communication skills, and analytical thinking.",
-        "Tecnologías y Herramientas": "Technologies & Tools",
-        "Enfoque de Aprendizaje": "Learning Focus",
-        "Habilidades Blandas": "Soft Skills",
-        "Cursos en Curso": "Ongoing Courses",
-        "Certificaciones e Idiomas 🎓": "Certifications & Languages 🎓",
-        "Idiomas": "Languages",
-        "Español – Nativo": "Spanish – Native",
-        "Inglés – Intermedio · EF SET C1 Avanzado · Puntaje 65/100": "English – Intermediate · EF SET C1 Advanced · Score 65/100",
-        "Japonés – Intermedio · JLPT N5 · Puntaje 144/180": "Japanese – Intermediate · JLPT N5 · Score 144/180",
-        "Encontrame en mis perfiles profesionales a continuación.": "Find me on my professional profiles below.",
-        "Redes Sociales 🌍": "Social Media 🌍",
-        "LinkedIn": "LinkedIn",
-        "GitHub": "GitHub"
+      const i18n = {
+        es: {
+          nav_home: "01_inicio",
+          nav_about: "02_sobre_mi",
+          nav_labs: "03_labs_y_exp",
+          nav_skills: "04_competencias",
+          nav_certs: "05_formacion",
+          nav_contact: "06_contacto",
+          hero_title: "Lucas Gastón Martínez",
+          hero_subtitle: "Perfil en transición hacia Ciberseguridad (IAM, GRC, SOC y Cloud), respaldado por más de 4 años como Analista Funcional en control de accesos, procesos operativos, SQL y Power BI.",
+          chip_loc: "Buenos Aires, AR",
+          chip_mode: "Remoto / Híbrido",
+          hero_cta_labs: "./ver_labs_y_exp",
+          hero_cta_contact: "./contacto",
+          about_title: "Sobre mí",
+          about_p1: "Egresado de la Diplomatura en Ciberseguridad de la UNTREF (proyecto final aprobado, certificado en trámite) con práctica activa en IAM, GRC, simulación SOC, Cloud y OSINT.",
+          about_p2: "Mi experiencia previa en entornos ERP y procesos operativos aporta criterio de negocio, mínimo privilegio, segregación de funciones (SoD), trazabilidad de datos y análisis con SQL, Power BI y n8n.",
+          about_cta: "./explorar_labs",
+          labs_title: "Proyectos, Labs y Trayectoria",
+          labs_intro: "Prácticas aplicadas de seguridad y gobierno de accesos junto a experiencia real en sistemas empresariales.",
+          lab_iam_title: "IAM, Entra ID y Auditoría SoD",
+          lab_iam_1: "Microsoft Entra ID: ciclo de vida de identidades, grupos RBAC, MFA y políticas base.",
+          lab_iam_2: "Auditoría SoD en SQL: detección automatizada de conflictos de acceso y fraude interno.",
+          lab_iam_3: "AWS y GRC: políticas IAM, llaves KMS y Gap Analysis (ISO 27001, NIST, CIS Controls).",
+          lab_soc_title: "SOC, OSINT y MITRE ATT&CK",
+          lab_soc_1: "Simulación SOC en Splunk y TryHackMe: análisis de logs y correlación de alertas.",
+          lab_soc_2: "Proyecto final IA y OSINT: auditoría en lab virtual con escáner en Python y MITRE ATT&CK.",
+          lab_soc_3: "Repositorio: GitHub (lucasgm94).",
+          exp_main_title: "Analista Funcional, Datos y Procesos · Cromosol",
+          exp_main_period: "09/2021 – 09/2025",
+          exp_main_1: "Altas, bajas y cambios de permisos en ERP y web bajo mínimo privilegio y SoD.",
+          exp_main_2: "Tableros en Power BI, conciliación de cobranzas y trazabilidad de datos.",
+          exp_main_3: "Requerimientos, testing funcional, incidencias (GLPI / Jira) y migración de ERP.",
+          exp_base_title: "Base Operativa y Contable (2018 – 2021)",
+          exp_base_period: "Distribuidora Sancri · Lustramax Mayorista · Rolito",
+          exp_base_1: "Conciliación de cuentas corrientes, control de facturación y cierres operativos.",
+          exp_base_2: "Testing funcional en migración de ERP y control de inventarios / caja y valores.",
+          skills_title: "Competencias Clave",
+          skills_intro: "Herramientas y marcos de trabajo ordenados por dominio técnico.",
+          sk_sec_title: "Seguridad, IAM y GRC",
+          sk_sec_1: "IAM, Microsoft Entra ID, Mínimo Privilegio, SoD, Gestión de Vulnerabilidades",
+          sk_sec_2: "GRC, Gap Analysis, CIS Controls, ISO/IEC 27000 / 27001, OSINT, MITRE ATT&CK",
+          sk_soc_title: "SOC, Redes y Cloud",
+          sk_soc_1: "Splunk, TryHackMe, Wireshark, Redes (OSI, TCP/IP), Linux (Kali Linux)",
+          sk_soc_2: "AWS (IAM, KMS, S3, Cloud Security), Docker, VirtualBox",
+          sk_data_title: "Datos y Automatización",
+          sk_data_1: "SQL (MySQL), PL/SQL (Oracle APEX), Python, PowerShell, n8n",
+          sk_data_2: "Power BI, Looker Studio, calidad y conciliación de datos",
+          sk_func_title: "Análisis Funcional e ITSM",
+          sk_func_1: "Relevamiento, documentación de procesos, testing funcional y evidencias",
+          sk_func_2: "ERP Softland, CoWeb, GLPI, Jira, Confluence, Trello, Notion, Miro",
+          certs_title: "Formación, Certificaciones e Idiomas",
+          edu_heading: "Educación",
+          edu_untref: "UNTREF: Diplomatura en Ciberseguridad (03/2026 – 11/2026) · Proyecto final aprobado · Certificado en trámite.",
+          certs_heading: "Certificaciones Destacadas",
+          cert_1: "Seguridad, GRC y SOC: SAP (GRC Access Control Fundamentals), Palo Alto Networks (Security Operations Fundamentals), IBM SkillsBuild (GRC, Vulnerability Management, System & Network Security), C1b3rwall (OSINT), Fortinet (Threat Landscape 3.0), LinkedIn Learning (ISO 27000).",
+          cert_2: "Cloud y Redes: AWS Entrena Argentina y AWS Skill Builder (Seguridad en la Nube, IAM, KMS, Auditoría Básica), Cisco (Networking Basics), Google (Cloud Computing).",
+          cert_3: "Datos y Automatización: Udemy (SQL TOTAL / MySQL), n8n (Course Level 1), UTN FRBA (Oracle APEX / PL/SQL), Santander Open Academy (Ciencia de Datos, IA Generativa, Transformación Digital).",
+          lang_heading: "Idiomas",
+          lang_es: "Español — Nativo",
+          lang_en: "Inglés — Avanzado (EF SET C2 · 73/100)",
+          lang_ja: "Japonés — Básico (JLPT N5 · 144/180)",
+          contact_title: "Contacto",
+          contact_desc: "Disponible para oportunidades en Ciberseguridad (IAM, GRC, SOC, Cloud) y roles híbridos de Análisis Funcional / Datos.",
+          contact_email_label: "Correo",
+          social_title: "Perfiles y Repositorios"
+        },
+        en: {
+          nav_home: "01_home",
+          nav_about: "02_about",
+          nav_labs: "03_labs_&_exp",
+          nav_skills: "04_skills",
+          nav_certs: "05_education",
+          nav_contact: "06_contact",
+          hero_title: "Lucas Gastón Martínez",
+          hero_subtitle: "Transitioning into Cybersecurity (IAM, GRC, SOC & Cloud), backed by 4+ years as a Functional Analyst working with access controls, business processes, SQL, and Power BI.",
+          chip_loc: "Buenos Aires, AR",
+          chip_mode: "Remote / Hybrid",
+          hero_cta_labs: "./view_labs_and_exp",
+          hero_cta_contact: "./contact",
+          about_title: "About Me",
+          about_p1: "Graduate of the Diploma in Cybersecurity at UNTREF (capstone approved, certificate pending issuance) with hands-on practice in IAM, GRC, SOC simulation, Cloud, and OSINT.",
+          about_p2: "My background in ERP and business operations brings a practical focus on least privilege, Segregation of Duties (SoD), data traceability, SQL, Power BI, and n8n.",
+          about_cta: "./explore_labs",
+          labs_title: "Projects, Labs & Journey",
+          labs_intro: "Hands-on security and access governance labs paired with real-world enterprise systems experience.",
+          lab_iam_title: "IAM, Entra ID & SoD Auditing",
+          lab_iam_1: "Microsoft Entra ID: identity lifecycle, RBAC groups, MFA, and security defaults.",
+          lab_iam_2: "SQL SoD Auditing: automated checks for access conflicts and internal fraud risk.",
+          lab_iam_3: "AWS & GRC: IAM policies, KMS keys, and Gap Analysis (ISO 27001, NIST, CIS Controls).",
+          lab_soc_title: "SOC, OSINT & MITRE ATT&CK",
+          lab_soc_1: "SOC simulation in Splunk & TryHackMe: log analysis and alert correlation.",
+          lab_soc_2: "AI & OSINT capstone: virtual lab audit with a Python scanner and MITRE ATT&CK mapping.",
+          lab_soc_3: "Repository: GitHub (lucasgm94).",
+          exp_main_title: "Functional, Data & Process Analyst · Cromosol",
+          exp_main_period: "09/2021 – 09/2025",
+          exp_main_1: "ERP & web access provisioning, changes, and offboarding under least privilege and SoD.",
+          exp_main_2: "Power BI dashboards, collections reconciliation, and data traceability.",
+          exp_main_3: "Requirements, functional testing, incidents (GLPI / Jira), and ERP migration.",
+          exp_base_title: "Operations & Accounting Base (2018 – 2021)",
+          exp_base_period: "Distribuidora Sancri · Lustramax Mayorista · Rolito",
+          exp_base_1: "Accounts receivable reconciliation, billing controls, and operational closings.",
+          exp_base_2: "Functional testing during legacy ERP migration and inventory / cash controls.",
+          skills_title: "Core Skills",
+          skills_intro: "Tools and frameworks organized by technical domain.",
+          sk_sec_title: "Security, IAM & GRC",
+          sk_sec_1: "IAM, Microsoft Entra ID, Least Privilege, SoD, Vulnerability Management",
+          sk_sec_2: "GRC, Gap Analysis, CIS Controls, ISO/IEC 27000 / 27001, OSINT, MITRE ATT&CK",
+          sk_soc_title: "SOC, Networking & Cloud",
+          sk_soc_1: "Splunk, TryHackMe, Wireshark, Networking (OSI, TCP/IP), Linux (Kali Linux)",
+          sk_soc_2: "AWS (IAM, KMS, S3, Cloud Security), Docker, VirtualBox",
+          sk_data_title: "Data & Automation",
+          sk_data_1: "SQL (MySQL), PL/SQL (Oracle APEX), Python, PowerShell, n8n",
+          sk_data_2: "Power BI, Looker Studio, data quality & reconciliation",
+          sk_func_title: "Functional Analysis & ITSM",
+          sk_func_1: "Requirements gathering, process documentation, functional testing & evidence",
+          sk_func_2: "Softland ERP, CoWeb, GLPI, Jira, Confluence, Trello, Notion, Miro",
+          certs_title: "Education, Certifications & Languages",
+          edu_heading: "Education",
+          edu_untref: "UNTREF: Diploma in Cybersecurity (03/2026 – 11/2026) · Capstone approved · Certificate pending issuance.",
+          certs_heading: "Key Certifications",
+          cert_1: "Security, GRC & SOC: SAP (GRC Access Control Fundamentals), Palo Alto Networks (Security Operations Fundamentals), IBM SkillsBuild (GRC, Vulnerability Management, System & Network Security), C1b3rwall (OSINT), Fortinet (Threat Landscape 3.0), LinkedIn Learning (ISO 27000).",
+          cert_2: "Cloud & Networking: AWS Entrena Argentina & AWS Skill Builder (Cloud Security, IAM, KMS, Basic Audit), Cisco (Networking Basics), Google (Cloud Computing).",
+          cert_3: "Data & Automation: Udemy (SQL TOTAL / MySQL), n8n (Course Level 1), UTN FRBA (Oracle APEX / PL/SQL), Santander Open Academy (Data Science, GenAI, Digital Transformation).",
+          lang_heading: "Languages",
+          lang_es: "Spanish — Native",
+          lang_en: "English — Advanced (EF SET C2 · 73/100)",
+          lang_ja: "Japanese — Basic (JLPT N5 · 144/180)",
+          contact_title: "Contact",
+          contact_desc: "Open to opportunities in Cybersecurity (IAM, GRC, SOC, Cloud) and hybrid Functional Analysis / Data roles.",
+          contact_email_label: "Email",
+          social_title: "Profiles & Repositories"
+        }
       };
 
-      let translated = false;
-      const btn = document.getElementById("translate-btn");
+      let currentLang = "es";
+      const toggleBtn = document.getElementById("translate-btn");
 
-      btn.addEventListener("click", () => {
-        const elements = document.querySelectorAll("body *:not(script):not(style):not(button)");
-        elements.forEach(el => {
-          if (el.childNodes.length === 1 && el.childNodes[0].nodeType === 3) {
-            const text = el.textContent.trim();
-            if (!translated && translations[text]) {
-              el.textContent = translations[text];
-            } else if (translated && Object.values(translations).includes(text)) {
-              const original = Object.keys(translations).find(k => translations[k] === text);
-              el.textContent = original;
-            }
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (i18n[lang] && i18n[lang][key]) {
+            el.textContent = i18n[lang][key];
           }
         });
+        const codeEl = toggleBtn.querySelector(".cyber-btn-code");
+        if (codeEl) {
+          codeEl.textContent = lang === "es" ? "EN" : "ES";
+        }
+      }
 
-        translated = !translated;
-        btn.style.transform = "rotateY(180deg)";
-        setTimeout(() => {
-          btn.textContent = translated ? "es" : "en";
-          btn.style.transform = "rotateY(0deg)";
-        }, 250);
+      toggleBtn.addEventListener("click", () => {
+        applyLanguage(currentLang === "es" ? "en" : "es");
       });
+
+      // Scroll progress bar
+      const progressBar = document.getElementById("scroll-progress");
+      window.addEventListener("scroll", () => {
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        progressBar.style.width = pct + "%";
+      });
+
+      // Typewriter effect cycling through roles
+      const phrases = [
+        "IAM & GRC Specialist",
+        "SOC & Cloud Security",
+        "Functional Analysis & Data"
+      ];
+      const twEl = document.getElementById("typewriter-text");
+      let pIdx = 0, cIdx = 0, deleting = false;
+
+      function typeLoop() {
+        const current = phrases[pIdx];
+        if (!deleting) {
+          twEl.textContent = current.substring(0, cIdx + 1);
+          cIdx++;
+          if (cIdx === current.length) {
+            deleting = true;
+            setTimeout(typeLoop, 1800);
+            return;
+          }
+        } else {
+          twEl.textContent = current.substring(0, cIdx - 1);
+          cIdx--;
+          if (cIdx === 0) {
+            deleting = false;
+            pIdx = (pIdx + 1) % phrases.length;
+          }
+        }
+        setTimeout(typeLoop, deleting ? 45 : 85);
+      }
+      typeLoop();
     </script>
 
   </body>
