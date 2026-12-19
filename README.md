@@ -1,4 +1,4 @@
-# 🖥️ Lucas Gastón Martínez — Cybersecurity & Functional Analysis Portfolio
+# 🖥️ Lucas Gastón Martinez — Cybersecurity & Functional Analysis Portfolio
 
 Personal portfolio website built with a terminal-inspired dark theme to showcase my transition into **Cybersecurity (IAM, GRC, SOC & Cloud)** alongside **4+ years of experience as a Functional Analyst** in access control, business processes, SQL, and Power BI.
 
@@ -22,5 +22,5 @@ This site brings together my hands-on labs, academic background (Diploma in Cybe
 
 ---
 
-_👋 Author: Lucas Gastón Martínez (`lucasgm94`)_  
+_👋 Author: Lucas Gastón Martinez (`lucasgm94`)_  
 📫 [LinkedIn](https://www.linkedin.com/in/lucas-gaston-martinez/) · [GitHub](https://github.com/lucasgm94)
