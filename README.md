@@ -17,11 +17,6 @@ This site brings together my hands-on labs, academic background (Diploma in Cybe
 - `assets/webfonts/` — Font Awesome icon webfonts
 - `images/` — Profile image (`fotolucas.jpg`)
 
-## 🚀 Future Improvements
-- Expand dedicated write-ups and repositories for IAM, SoD SQL audits, and SOC/OSINT labs
-- Add downloadable CV / certificate links once official issuance is completed
-- Continue refining UI micro-interactions and accessibility
-
 ## 🔗 Live Website
 👉 [https://lucasgm94.github.io/personal-web/](https://lucasgm94.github.io/personal-web/)
 
